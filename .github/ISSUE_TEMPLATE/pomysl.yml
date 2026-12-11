@@ -1,0 +1,14 @@
+name: Pomysł / Idea
+description: Co mogłoby się znaleźć w aplikacji / What could be added
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Nie podawaj danych dziecka. Zgłoszenie jest publiczne. / Do not include child data. This is public.**
+  - type: textarea
+    id: pomysl
+    attributes:
+      label: Twój pomysł / Your idea
+    validations:
+      required: true

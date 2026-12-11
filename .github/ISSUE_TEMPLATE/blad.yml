@@ -1,0 +1,37 @@
+name: Błąd / Bug
+description: Coś nie działa albo wygląda źle w Liczydełku / Something is wrong in Little Abacus
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Nie podawaj imienia, nazwiska ani zdjęć dziecka. Zgłoszenie jest publiczne.**
+        **Do not include your child's name or photos. This report is public.**
+        Prywatne sprawy: contact@sajenko.com
+  - type: textarea
+    id: co
+    attributes:
+      label: Co się stało? / What happened?
+      description: Opisz błąd własnymi słowami. Describe the problem in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: kroki
+    attributes:
+      label: Jak to powtórzyć? / How to reproduce?
+      description: Która lekcja lub gra, co dotknięte po kolei. Which lesson or game, what you tapped.
+  - type: input
+    id: urzadzenie
+    attributes:
+      label: Urządzenie i wersja iOS / Device and iOS version
+      placeholder: "np. iPhone 15, iOS 18.2 / e.g. iPad 6, iOS 17"
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja aplikacji / App version
+      description: Ustawienia → Liczydełko lub App Store. Settings → app or App Store.
+  - type: textarea
+    id: zrzut
+    attributes:
+      label: Zrzut ekranu / Screenshot
+      description: Możesz przeciągnąć obraz tutaj. Upewnij się, że nie widać danych dziecka. You can drag an image here; make sure no child data is visible.
