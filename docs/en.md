@@ -5,7 +5,7 @@ lang: en
 
 # Little Abacus Privacy Policy
 
-**Effective date:** December 8, 2026
+**Effective date:** December 14, 2026
 [Wersja polska](pl.html)
 
 Little Abacus (Polish name: Liczydełko) is a math learning app for children on iPhone and iPad. We want it to be safe for children and easy to understand for parents. In short:
@@ -39,16 +39,21 @@ So that a child can continue where they left off, the app stores on the device:
 
 - the selected visual theme,
 - a first name or nickname, if the child enters one (the field is **optional**, up to 20 characters, and is used only to greet the child in the app),
-- stars earned in lessons and best scores in games,
-- settings: sounds on or off, automatic reading by the narrator, the last selected subject and the expanded topics on the home screen.
+- stars earned in lessons, and medals and best scores in games,
+- results of times table facts: for each fact, whether the last three first tries were right (shown on the "Times table map" screen),
+- the days on which the child practised, and how many tasks of each lesson were done on that day and how many of them were not solved on the first try, as well as the kinds of mistakes (for example mixing up the numerator and the denominator). A task can be tried several times, but only the first try is recorded. A parent can see a summary on the "Your child's progress" screen behind the parental gate. This record covers the last 90 days,
+- the "10 days out of 14" challenge: the day it was started and a list of completed challenges with their dates,
+- the stickers earned (the days on which the child got them; kept for as long as the app is installed),
+- settings: sounds on or off, automatic reading by the narrator, the last selected subject and the expanded topics on the home screen,
+- the list of purchased topics (product identifiers), so that they stay unlocked without an internet connection.
 
 This information **never leaves the device**, and the developer has no access to it. We recommend entering a nickname or a first name only, not a full name.
 
 **Device backups.** If backups are turned on (iCloud or a computer), iOS may include the app's data in the backup, just like the data of other apps. Backups are created and stored by Apple or on the parent's computer, not by the developer.
 
-**How to delete the data.** Simply delete the app from the device. All saved progress and settings are removed with it. The nickname can also be changed or cleared at any time in the app settings (the paintbrush button on the home screen). Purchases are not lost: after reinstalling, they can be recovered with the "Restore Purchases" button.
+**How to delete the data.** Simply delete the app from the device. Saved progress and settings are removed with it. The nickname can also be changed or cleared at any time in the app settings (the palette button on the home screen). Purchases are not lost: after reinstalling, they can be recovered with the "Restore Purchases" button on the purchase screen.
 
-**Narrator.** Instructions are read aloud by the built-in iOS voice. Text is turned into speech on the device and is not sent to the internet.
+**Narrator.** Some texts (in the Polish version most explanations, instructions, hints and praise; in the English version mainly praise and short messages) are **recordings included in the app**, generated in advance by the developer with speech synthesis. All other texts are read by the built-in iOS voice, on the device. While the app is being used, nothing is sent to the internet, including the child's name.
 
 ## 4. In-app purchases
 
@@ -56,7 +61,7 @@ The first lesson of every topic is free. The remaining lessons can be bought wit
 
 - Before a purchase and before restoring purchases, the app shows a **parental gate** (a task an adult can solve quickly but a young child cannot).
 - Payment is handled entirely by **Apple** through the App Store. The developer **does not receive** card details, email address, Apple ID or any other buyer information.
-- The app only asks Apple's system **which topics have been purchased**, in order to unlock them. We do not store or send this information anywhere else.
+- The app only asks Apple's system **which topics have been purchased**, in order to unlock them. It remembers that list on the device (section 3) and does not send it to the developer.
 - Purchases can be shared with family members through Family Sharing. If a parent has turned on Ask to Buy, the purchase waits for the parent's approval.
 
 How Apple processes payment data is described in Apple's privacy policy: <https://www.apple.com/legal/privacy/>.
@@ -71,7 +76,7 @@ The app is made for children and is listed in the Kids category of the App Store
 
 - **we do not collect personal information from children**, within the meaning of the U.S. Children's Online Privacy Protection Act (COPPA) or the EU General Data Protection Regulation (GDPR),
 - there are no ads, no third-party analytics and no way to contact other people,
-- purchases and any links leading outside the app (for example to this page) are available only after passing the parental gate.
+- purchases and links leading outside the app (for example to this page) are available only after passing the parental gate.
 
 Because no data ever reaches the developer, there is no data we could provide, correct or delete on request. Everything the app remembers is on the child's device, and a parent removes it by deleting the app (section 3). Parents can always contact us at the address in section 1.
 
