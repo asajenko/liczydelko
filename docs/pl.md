@@ -5,7 +5,7 @@ lang: pl
 
 # Polityka prywatności aplikacji Liczydełko
 
-**Obowiązuje od:** 8 grudnia 2026 r.
+**Obowiązuje od:** 14 grudnia 2026 r.
 [English version](en.html)
 
 Liczydełko to aplikacja do nauki matematyki dla dzieci na iPhone'a i iPada. Zależy nam, żeby była bezpieczna dla dziecka i zrozumiała dla rodzica. Najważniejsze w skrócie:
@@ -39,16 +39,21 @@ Aplikacja **nie zbiera, nie wysyła i nie udostępnia** nikomu żadnych danych o
 
 - wybrany motyw graficzny,
 - imię lub ksywkę, jeśli dziecko ją wpisze (pole jest **dobrowolne**, do 20 znaków; służy tylko do powitania dziecka w aplikacji),
-- zdobyte gwiazdki w lekcjach i najlepsze wyniki w grach,
-- ustawienia: dźwięki włączone lub wyłączone, automatyczne czytanie przez lektora, ostatnio wybrany przedmiot i rozwinięte tematy na ekranie głównym.
+- zdobyte gwiazdki w lekcjach oraz medale i najlepsze wyniki w grach,
+- wyniki działań z tabliczki mnożenia: dla każdego działania, czy trzy ostatnie pierwsze próby były dobre (na ekranie „Mapa tabliczki”),
+- dni, w których dziecko ćwiczyło, oraz ile zadań w danej lekcji zrobiło danego dnia i ile z nich nie udało się za pierwszym razem, a także rodzaje pomyłek (np. mylenie licznika z mianownikiem). Zadanie można próbować kilka razy, ale zapisywana jest tylko pierwsza próba. Rodzic widzi podsumowanie na ekranie „Postępy dziecka” za bramką dla rodzica. Ten zapis obejmuje ostatnie 90 dni,
+- wyzwanie „10 dni w 14”: dzień jego rozpoczęcia i listę ukończonych wyzwań z datami,
+- zdobyte naklejki (dni, w których dziecko je dostało; są przechowywane tak długo, jak aplikacja),
+- ustawienia: dźwięki włączone lub wyłączone, automatyczne czytanie przez lektora, ostatnio wybrany przedmiot i rozwinięte tematy na ekranie głównym,
+- listę kupionych tematów (identyfikatory produktów), żeby były odblokowane także bez internetu.
 
 Te informacje **nie opuszczają urządzenia** i twórca nie ma do nich dostępu. Radzimy wpisać ksywkę albo samo imię, a nie pełne imię i nazwisko.
 
 **Kopia zapasowa urządzenia.** Jeśli na urządzeniu włączona jest kopia zapasowa (iCloud albo komputer), system iOS może zapisać w niej także dane aplikacji, tak samo jak dane innych aplikacji. Kopię tworzy i przechowuje Apple albo komputer rodzica, nie twórca aplikacji.
 
-**Jak usunąć dane.** Wystarczy usunąć aplikację z urządzenia. Razem z nią znikają wszystkie zapisane postępy i ustawienia. Ksywkę można też w każdej chwili zmienić lub skasować w ustawieniach aplikacji (przycisk z pędzlem na ekranie głównym). Zakupy nie przepadają: po ponownej instalacji można je odzyskać przyciskiem „Przywróć zakupy”.
+**Jak usunąć dane.** Wystarczy usunąć aplikację z urządzenia. Razem z nią znikają zapisane postępy i ustawienia. Ksywkę można też w każdej chwili zmienić lub skasować w ustawieniach aplikacji (przycisk z paletą na ekranie głównym). Zakupy nie przepadają: po ponownej instalacji można je odzyskać przyciskiem „Przywróć zakupy” na ekranie zakupu.
 
-**Lektor.** Polecenia czyta wbudowany głos systemu iOS. Tekst jest zamieniany na mowę na urządzeniu, bez wysyłania go do internetu.
+**Lektor.** Część tekstów (w polskiej wersji większość wyjaśnień, poleceń, podpowiedzi i pochwał, w angielskiej głównie pochwały i krótkie komunikaty) to **nagrania dołączone do aplikacji**, wygenerowane wcześniej przez twórcę za pomocą syntezy mowy. Pozostałe teksty czyta wbudowany głos systemu iOS, na urządzeniu. W czasie korzystania z aplikacji nic nie jest wysyłane do internetu, także imię dziecka.
 
 ## 4. Zakupy w aplikacji
 
@@ -56,7 +61,7 @@ Pierwsza lekcja każdego tematu jest darmowa. Pozostałe lekcje można kupić je
 
 - Przed zakupem i przed przywracaniem zakupów aplikacja pokazuje **bramkę dla rodzica** (zadanie, które dorosły rozwiąże szybko, a młodsze dziecko nie).
 - Płatność w całości obsługuje **Apple** przez App Store. Twórca aplikacji **nie otrzymuje** danych karty, adresu e-mail, Apple ID ani innych danych kupującego.
-- Aplikacja sprawdza w systemie Apple tylko, **które tematy zostały kupione**, żeby je odblokować. Tej informacji nie zapisujemy ani nie przesyłamy nigdzie indziej.
+- Aplikacja sprawdza w systemie Apple tylko, **które tematy zostały kupione**, żeby je odblokować. Tę listę zapamiętuje na urządzeniu (punkt 3) i nie przesyła jej twórcy.
 - Zakupy można udostępnić rodzinie przez Chmurę rodzinną (Family Sharing). Jeśli rodzic włączył funkcję „Pytaj o kupno”, zakup czeka na jego zgodę.
 
 Przetwarzanie danych przy płatności opisuje polityka prywatności Apple: <https://www.apple.com/legal/privacy/>.
@@ -71,7 +76,7 @@ Aplikacja jest przeznaczona dla dzieci i znajduje się w kategorii „Dla dzieci
 
 - **nie zbieramy danych osobowych dzieci**, w rozumieniu RODO (UE) ani amerykańskiej ustawy COPPA,
 - nie ma w niej reklam, analityki innych firm ani możliwości kontaktu z innymi osobami,
-- zakupy i ewentualne odnośniki poza aplikację (np. do tej strony) są dostępne dopiero po przejściu bramki dla rodzica.
+- zakupy i odnośniki poza aplikację (np. do tej strony) są dostępne dopiero po przejściu bramki dla rodzica.
 
 Ponieważ żadne dane nie trafiają do twórcy, nie ma danych, które moglibyśmy udostępnić, poprawić lub usunąć na prośbę. Wszystko, co aplikacja zapamiętuje, jest na urządzeniu dziecka i rodzic usuwa to, usuwając aplikację (punkt 3). Z pytaniami można zawsze napisać na adres z punktu 1.
 
