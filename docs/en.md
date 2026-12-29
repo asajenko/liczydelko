@@ -51,7 +51,7 @@ This information **never leaves the device**, and the developer has no access to
 
 **Device backups.** If backups are turned on (iCloud or a computer), iOS may include the app's data in the backup, just like the data of other apps. Backups are created and stored by Apple or on the parent's computer, not by the developer.
 
-**How to delete the data.** Simply delete the app from the device. Saved progress and settings are removed with it. The nickname can also be changed or cleared at any time in the app settings (the palette button on the home screen). Purchases are not lost: after reinstalling, they can be recovered with the "Restore Purchases" button on the purchase screen.
+**How to delete the data.** Simply delete the app from the device. Saved progress and settings are removed with it. The nickname can also be changed or cleared at any time in the app settings (the gear button on the home screen). Purchases are not lost: after reinstalling, they can be recovered with the "Restore Purchases" button on the purchase screen.
 
 **Narrator.** Some texts (in the Polish version most explanations, instructions, hints and praise; in the English version mainly praise and short messages) are **recordings included in the app**, generated in advance by the developer with speech synthesis. All other texts are read by the built-in iOS voice, on the device. While the app is being used, nothing is sent to the internet, including the child's name.
 

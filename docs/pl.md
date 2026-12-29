@@ -51,7 +51,7 @@ Te informacje **nie opuszczają urządzenia** i twórca nie ma do nich dostępu.
 
 **Kopia zapasowa urządzenia.** Jeśli na urządzeniu włączona jest kopia zapasowa (iCloud albo komputer), system iOS może zapisać w niej także dane aplikacji, tak samo jak dane innych aplikacji. Kopię tworzy i przechowuje Apple albo komputer rodzica, nie twórca aplikacji.
 
-**Jak usunąć dane.** Wystarczy usunąć aplikację z urządzenia. Razem z nią znikają zapisane postępy i ustawienia. Ksywkę można też w każdej chwili zmienić lub skasować w ustawieniach aplikacji (przycisk z paletą na ekranie głównym). Zakupy nie przepadają: po ponownej instalacji można je odzyskać przyciskiem „Przywróć zakupy” na ekranie zakupu.
+**Jak usunąć dane.** Wystarczy usunąć aplikację z urządzenia. Razem z nią znikają zapisane postępy i ustawienia. Ksywkę można też w każdej chwili zmienić lub skasować w ustawieniach aplikacji (przycisk z kołem zębatym na ekranie głównym). Zakupy nie przepadają: po ponownej instalacji można je odzyskać przyciskiem „Przywróć zakupy” na ekranie zakupu.
 
 **Lektor.** Część tekstów (w polskiej wersji większość wyjaśnień, poleceń, podpowiedzi i pochwał, w angielskiej głównie pochwały i krótkie komunikaty) to **nagrania dołączone do aplikacji**, wygenerowane wcześniej przez twórcę za pomocą syntezy mowy. Pozostałe teksty czyta wbudowany głos systemu iOS, na urządzeniu. W czasie korzystania z aplikacji nic nie jest wysyłane do internetu, także imię dziecka.
 
