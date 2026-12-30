@@ -13,7 +13,7 @@ Liczydełko to aplikacja do nauki matematyki dla dzieci na iPhone'a i iPada. Zal
 - **Nie zbieramy żadnych danych**: ani dziecka, ani rodzica.
 - **Nie ma kont, logowania ani naszego serwera.** Aplikacja nie wysyła nam niczego.
 - **Nie ma reklam, zewnętrznej analityki ani śledzenia.**
-- Postępy i ustawienia zostają **tylko na urządzeniu**.
+- Postępy i ustawienia zostają **na urządzeniu**; jeśli rodzic włączy opcjonalną synchronizację, także w jego własnym iCloud. Nigdy nie trafiają do nas.
 - Zakupy obsługuje **Apple**, a przed zakupem jest **bramka dla rodzica**.
 
 ## 1. Kto odpowiada za aplikację
@@ -47,13 +47,15 @@ Aplikacja **nie zbiera, nie wysyła i nie udostępnia** nikomu żadnych danych o
 - ustawienia: dźwięki włączone lub wyłączone, automatyczne czytanie przez lektora, ostatnio wybrany przedmiot i rozwinięte tematy na ekranie głównym,
 - listę kupionych tematów (identyfikatory produktów), żeby były odblokowane także bez internetu.
 
-Te informacje **nie opuszczają urządzenia** i twórca nie ma do nich dostępu. Radzimy wpisać ksywkę albo samo imię, a nie pełne imię i nazwisko.
+Te informacje **nie trafiają do twórcy**, który nie ma do nich dostępu. Domyślnie zostają tylko na urządzeniu (zob. synchronizacja iCloud poniżej). Radzimy wpisać ksywkę albo samo imię, a nie pełne imię i nazwisko.
+
+**Synchronizacja iCloud (opcjonalna).** Rodzic może za bramką w ekranie „Dla rodziców” włączyć synchronizację postępu. Funkcja jest domyślnie wyłączona. Po włączeniu gwiazdki, medale i rekordy, naklejki, listę ukończonych wyzwań oraz wybrany motyw i ksywkę aplikacja zapisuje w usłudze iCloud (pamięć klucz-wartość) na koncie Apple rodzica, aby pojawiły się na jego innych urządzeniach z tym samym kontem. Dane przechowuje i przesyła Apple na zasadach swojej polityki prywatności; twórca nie ma do nich dostępu. Synchronizację można w każdej chwili wyłączyć w tym samym miejscu; dane w iCloud usuwa rodzic w ustawieniach iCloud urządzenia („Zarządzaj pamięcią” → Liczydełko).
 
 **Kopia zapasowa urządzenia.** Jeśli na urządzeniu włączona jest kopia zapasowa (iCloud albo komputer), system iOS może zapisać w niej także dane aplikacji, tak samo jak dane innych aplikacji. Kopię tworzy i przechowuje Apple albo komputer rodzica, nie twórca aplikacji.
 
 **Jak usunąć dane.** Wystarczy usunąć aplikację z urządzenia. Razem z nią znikają zapisane postępy i ustawienia. Ksywkę można też w każdej chwili zmienić lub skasować w ustawieniach aplikacji (przycisk z kołem zębatym na ekranie głównym). Zakupy nie przepadają: po ponownej instalacji można je odzyskać przyciskiem „Przywróć zakupy” na ekranie zakupu.
 
-**Lektor.** Część tekstów (w polskiej wersji większość wyjaśnień, poleceń, podpowiedzi i pochwał, w angielskiej głównie pochwały i krótkie komunikaty) to **nagrania dołączone do aplikacji**, wygenerowane wcześniej przez twórcę za pomocą syntezy mowy. Pozostałe teksty czyta wbudowany głos systemu iOS, na urządzeniu. W czasie korzystania z aplikacji nic nie jest wysyłane do internetu, także imię dziecka.
+**Lektor.** Część tekstów (w polskiej wersji większość wyjaśnień, poleceń, podpowiedzi i pochwał, w angielskiej głównie pochwały i krótkie komunikaty) to **nagrania dołączone do aplikacji**, wygenerowane wcześniej przez twórcę za pomocą syntezy mowy. Pozostałe teksty czyta wbudowany głos systemu iOS, na urządzeniu. W czasie korzystania z aplikacji nic nie jest wysyłane do twórcy ani do internetu przez samą aplikację, także imię dziecka. Wyjątkiem jest opcjonalna synchronizacja iCloud opisana wyżej, którą obsługuje system iOS.
 
 ## 4. Zakupy w aplikacji
 

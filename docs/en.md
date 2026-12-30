@@ -13,7 +13,7 @@ Little Abacus (Polish name: Liczydełko) is a math learning app for children on 
 - **We do not collect any data** – neither from children nor from parents.
 - **There are no accounts, no sign-in and no server of ours.** The app sends us nothing.
 - **There are no ads, no third-party analytics and no tracking.**
-- Progress and settings stay **on the device only**.
+- Progress and settings stay **on the device**, or in the parent's own iCloud if the parent turns on the optional sync. They never reach us.
 - Purchases are handled by **Apple**, and a **parental gate** is shown before any purchase.
 
 ## 1. Who is responsible for the app
@@ -47,13 +47,15 @@ So that a child can continue where they left off, the app stores on the device:
 - settings: sounds on or off, automatic reading by the narrator, the last selected subject and the expanded topics on the home screen,
 - the list of purchased topics (product identifiers), so that they stay unlocked without an internet connection.
 
-This information **never leaves the device**, and the developer has no access to it. We recommend entering a nickname or a first name only, not a full name.
+This information **never reaches the developer**, who has no access to it. By default it stays on the device only (see iCloud sync below). We recommend entering a nickname or a first name only, not a full name.
+
+**iCloud sync (optional).** Behind the parental gate, in the "For parents" screen, a parent can turn on progress sync. It is off by default. When on, the app saves stars, medals and records, stickers, the list of completed challenges, and the chosen theme and nickname in iCloud (key-value storage) on the parent's Apple account, so they appear on the parent's other devices signed in to the same account. Apple stores and transfers the data under its own privacy policy; the developer has no access to it. Sync can be turned off at any time in the same place; the parent deletes the data from iCloud in the device's iCloud settings ("Manage Storage" → Liczydełko).
 
 **Device backups.** If backups are turned on (iCloud or a computer), iOS may include the app's data in the backup, just like the data of other apps. Backups are created and stored by Apple or on the parent's computer, not by the developer.
 
 **How to delete the data.** Simply delete the app from the device. Saved progress and settings are removed with it. The nickname can also be changed or cleared at any time in the app settings (the gear button on the home screen). Purchases are not lost: after reinstalling, they can be recovered with the "Restore Purchases" button on the purchase screen.
 
-**Narrator.** Some texts (in the Polish version most explanations, instructions, hints and praise; in the English version mainly praise and short messages) are **recordings included in the app**, generated in advance by the developer with speech synthesis. All other texts are read by the built-in iOS voice, on the device. While the app is being used, nothing is sent to the internet, including the child's name.
+**Narrator.** Some texts (in the Polish version most explanations, instructions, hints and praise; in the English version mainly praise and short messages) are **recordings included in the app**, generated in advance by the developer with speech synthesis. All other texts are read by the built-in iOS voice, on the device. While the app is being used, the app itself sends nothing to the developer or to the internet, including the child's name. The only exception is the optional iCloud sync described above, which is handled by iOS.
 
 ## 4. In-app purchases
 
